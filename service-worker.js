@@ -1,4 +1,4 @@
-const CACHE_NAME = "fg-analysis-shell-v2";
+const CACHE_NAME = "fg-analysis-shell-v2-1";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -7,7 +7,6 @@ const APP_SHELL = [
   "./assets/app-icon-180.png",
   "./assets/app-icon-192.png",
   "./assets/app-icon-512.png",
-  "./assets/indofood-logo.jpg"
 ];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));

@@ -2,26 +2,26 @@
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102f59"><meta name="description" content="Digital Finish Good QC production record"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FG Analysis"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Finish Good Analysis</title>
+<meta name="theme-color" content="#171717"><meta name="description" content="Digital Finish Good QC production record"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FG Analysis"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Finish Good Analysis</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="assets/app-icon-192.png"><link rel="apple-touch-icon" href="assets/app-icon-180.png">
 <style>
-:root{--navy:#102f59;--blue:#244d7d;--ink:#17263a;--muted:#718096;--line:#e5eaf0;--bg:#f4f6f9;--white:#fff;--green:#16865b;--red:#c44747;--shadow:0 8px 28px rgba(16,47,89,.07)}
+:root{--navy:#171717;--blue:#b8860b;--ink:#242424;--muted:#77736a;--line:#e7dfca;--bg:#f6f3eb;--white:#fff;--green:#477b36;--red:#b43d32;--gold:#f2c94c;--shadow:0 9px 28px rgba(25,22,15,.09)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 button,input,select{font:inherit}button{cursor:pointer;border:0}.app{max-width:1440px;margin:auto;padding:22px}
-header{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px 20px;box-shadow:var(--shadow)}
-.brand{display:flex;align-items:center;gap:15px;min-width:0}.brand img.logo{width:170px;max-height:66px;object-fit:contain;object-position:left center}.brand .appmark{width:48px;height:48px;border-radius:14px;display:none}.brand h1{font-size:18px;margin:0;color:var(--navy);letter-spacing:.1px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;background:linear-gradient(115deg,#171717 0%,#29251a 55%,#b8860b 100%);color:#fff;border:1px solid #4c4020;border-radius:18px;padding:15px 20px;box-shadow:var(--shadow)}
+.brand{display:flex;align-items:center;gap:15px;min-width:0}.brand-icon{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,#f6d76e,#a87908);color:#171717;display:grid;place-items:center;font-weight:900;font-size:17px;letter-spacing:-1px;box-shadow:inset 0 1px 4px #fff8}.brand img.logo{width:170px;max-height:66px;object-fit:contain;object-position:left center}.brand .appmark{width:48px;height:48px;border-radius:14px;display:none}.brand h1{font-size:18px;margin:0;color:#f7d66b;letter-spacing:.1px}.brand p{margin:2px 0 0;color:#eee3c2;font-size:12px}
 .header-actions{display:flex;align-items:center;gap:9px}.pill{font-size:11px;padding:6px 10px;background:#edf3f9;color:var(--blue);border-radius:99px;font-weight:700}
-nav{display:flex;gap:7px;margin:18px 0;flex-wrap:wrap}.navbtn{padding:10px 15px;border-radius:11px;background:transparent;color:#607086;font-weight:650}.navbtn.active{background:var(--navy);color:#fff;box-shadow:0 5px 14px #102f5930}
-.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:var(--shadow);margin-bottom:16px}.panel h2{font-size:17px;margin:0 0 4px;color:var(--navy)}.sub{color:var(--muted);font-size:12px;margin:0 0 16px}
+nav{display:flex;gap:7px;margin:18px 0;flex-wrap:wrap}.navbtn{padding:10px 15px;border-radius:11px;background:transparent;color:#607086;font-weight:650}.navbtn.active{background:linear-gradient(110deg,#171717,#b8860b);color:#fff;box-shadow:0 5px 14px #8b6b1b35}
+.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:var(--shadow);margin-bottom:16px}.panel h2{font-size:17px;margin:0 0 4px;color:#8a6508}.sub{color:var(--muted);font-size:12px;margin:0 0 16px}
 .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.col-12{grid-column:span 12}.col-8{grid-column:span 8}.col-6{grid-column:span 6}.col-4{grid-column:span 4}.col-3{grid-column:span 3}
 .field label{display:block;font-size:12px;font-weight:700;color:#53647a;margin:0 0 6px}.field input,.field select{width:100%;border:1px solid #dce3eb;border-radius:10px;padding:10px 11px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:#5e83ae;box-shadow:0 0 0 3px #244d7d16}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;transition:.15s}.btn.primary{background:var(--navy);color:#fff}.btn.secondary{background:#edf2f7;color:var(--navy)}.btn.outline{background:#fff;color:var(--navy);border:1px solid #d9e1ea}.btn.green{background:#e8f6ef;color:#11744c}.btn.danger{background:#fff0f0;color:#b23d3d}.btn:disabled{opacity:.5;cursor:not-allowed}
-.drop{border:1.5px dashed #b8c8d9;background:#f8fafc;border-radius:14px;padding:22px;text-align:center}.drop strong{display:block;color:var(--navy);margin:7px 0 3px}.drop small{color:var(--muted)}.drop input{display:none}.preview{max-width:100%;max-height:320px;border-radius:12px;border:1px solid var(--line);display:none;margin:14px auto 0}
-.progress{height:7px;background:#e9eef4;border-radius:20px;overflow:hidden;margin:12px 0}.progress>i{display:block;height:100%;width:0;background:#244d7d;transition:width .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;transition:.15s}.btn.primary{background:linear-gradient(110deg,#171717,#a87908);color:#fff}.btn.secondary{background:#edf2f7;color:var(--navy)}.btn.outline{background:#fff;color:var(--navy);border:1px solid #d9e1ea}.btn.green{background:#e8f6ef;color:#11744c}.btn.danger{background:#fff0f0;color:#b23d3d}.btn:disabled{opacity:.5;cursor:not-allowed}
+.drop{border:1.5px dashed #b28a21;background:#fbf8ef;border-radius:14px;padding:22px;text-align:center}.drop strong{display:block;color:var(--navy);margin:7px 0 3px}.drop small{color:var(--muted)}.drop input{display:none}.preview{max-width:100%;max-height:320px;border-radius:12px;border:1px solid var(--line);display:none;margin:14px auto 0}
+.progress{height:7px;background:#e9eef4;border-radius:20px;overflow:hidden;margin:12px 0}.progress>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#171717,#f2c94c);transition:width .2s}
 .status{font-size:12px;color:var(--muted);margin-top:7px}.notice{background:#fff8e8;border:1px solid #f0dfb8;color:#795b19;padding:11px 13px;border-radius:11px;font-size:12px;margin:12px 0}
 .ocrtext{width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.5 ui-monospace,monospace;color:#526174;resize:vertical}
-.shift{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:15px 0}.shift-head{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#f7f9fc;border-bottom:1px solid var(--line)}.shift-head h3{margin:0;color:var(--navy);font-size:14px}.tablewrap{overflow:auto}
-table{border-collapse:collapse;width:100%;min-width:720px}th,td{border-bottom:1px solid #e9edf2;padding:7px 8px;text-align:center;font-size:12px}th{background:#fbfcfd;color:#52647a;font-size:11px;white-space:nowrap}td input{width:100%;min-width:48px;border:1px solid transparent;background:transparent;text-align:center;padding:6px 3px;border-radius:6px;color:var(--ink)}td input:focus{outline:none;border-color:#9db3ca;background:#fff}td .linecell{font-weight:800;color:var(--navy);width:48px}.codeinput{min-width:120px;text-align:left;font-weight:650}.empty{text-align:center;color:#8b98a8;padding:25px}
+.shift{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:15px 0}.shift-head{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:linear-gradient(100deg,#202020,#574313);color:#fff;border-bottom:1px solid var(--line)}.shift-head h3{margin:0;color:#f7d66b;font-size:14px}.tablewrap{overflow:auto}
+table{border-collapse:collapse;width:100%;min-width:720px}th,td{border-bottom:1px solid #e9edf2;padding:7px 8px;text-align:center;font-size:12px}th{background:#f4edda;color:#55420c;font-size:11px;white-space:nowrap}td input{width:100%;min-width:48px;border:1px solid transparent;background:transparent;text-align:center;padding:6px 3px;border-radius:6px;color:var(--ink)}td input:focus{outline:none;border-color:#9db3ca;background:#fff}td .linecell{font-weight:800;color:var(--navy);width:48px}.codeinput{min-width:120px;text-align:left;font-weight:650}.empty{text-align:center;color:#8b98a8;padding:25px}
 .actions{display:flex;gap:8px;flex-wrap:wrap}.bookhead{text-align:center;padding:5px 0 14px}.bookhead img{width:130px;max-height:58px;object-fit:contain}.bookhead h2{margin:5px 0 0;font-size:18px;letter-spacing:.5px}.bookmeta{display:flex;justify-content:space-between;gap:12px;color:#59697d;font-size:12px;margin:10px 0}
 .settings-row{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:8px;align-items:end;padding:10px 0;border-bottom:1px solid var(--line)}.settings-row input{min-width:0}
 footer{text-align:center;color:#8b98a8;font-size:11px;padding:14px}
@@ -34,7 +34,7 @@ footer{text-align:center;color:#8b98a8;font-size:11px;padding:14px}
 <body>
 <div class="app">
 <header>
- <div class="brand"><img class="logo" src="assets/indofood-logo.jpg" alt="Logo Indofood"><div><h1>Finish Good Analysis</h1><p>Digital production record · QC</p></div></div>
+ <div class="brand"><div class="brand-icon">FG</div><div><h1>Finish Good Analysis</h1><p>Digital production record · QC</p></div></div>
  <div class="header-actions"><span class="pill">FG ANALYSIS</span><button class="btn secondary" id="installApp" hidden>＋ Pasang aplikasi</button><button class="btn outline" id="settingsQuick">⚙ Pengaturan</button></div>
 </header>
 <nav class="no-print">
@@ -45,7 +45,7 @@ footer{text-align:center;color:#8b98a8;font-size:11px;padding:14px}
 
 <section id="inputPage">
  <div class="panel">
-  <h2>Input jadwal produksi</h2><p class="sub">Unggah foto jadwal dari QC Field. Hasil pembacaan OCR merupakan draft dan wajib diperiksa sebelum digunakan.</p>
+  <h2>Input jadwal produksi</h2><p class="sub">Unggah foto jadwal dari QC Field. OCR membaca flavour per baris secara mendatar untuk setiap shift. Hasil tetap wajib diperiksa.</p>
   <div class="grid">
    <div class="col-8">
     <label class="drop" for="scheduleFile" id="dropzone"><span style="font-size:26px">⇧</span><strong>Pilih foto jadwal produksi</strong><small>JPG, PNG, atau WEBP · Foto tegak, terang, dan tidak terpotong memberi hasil lebih baik</small><input id="scheduleFile" type="file" accept="image/*"></label>
@@ -60,7 +60,7 @@ footer{text-align:center;color:#8b98a8;font-size:11px;padding:14px}
   </div>
  </div>
  <div class="panel">
-  <div class="inline" style="justify-content:space-between"><div><h2>Hasil pembacaan OCR</h2><p class="sub">Teks hasil OCR dapat diperiksa atau disalin. Draft baris dibuat sebagai bantuan, bukan data final.</p></div><button class="btn secondary" id="makeDraft">Buat draft dari teks</button></div>
+  <div class="inline" style="justify-content:space-between"><div><h2>Hasil pembacaan OCR</h2><p class="sub">Teks hasil OCR dapat diperiksa atau disalin. Kode flavour diambil mendatar pada baris Line yang sama untuk Shift 1, Shift 2, dan Shift 3.</p></div><button class="btn secondary" id="makeDraft">Buat draft dari teks</button></div>
   <textarea class="ocrtext" id="ocrText" placeholder="Teks hasil OCR akan muncul di sini. Kamu juga bisa menempelkan teks hasil pembacaan lain."></textarea>
  </div>
  <div class="panel">
@@ -76,7 +76,7 @@ footer{text-align:center;color:#8b98a8;font-size:11px;padding:14px}
   <div class="notice">Untuk WhatsApp, perangkat akan membuka menu berbagi jika mendukung. Pilih WhatsApp. Jika tidak, unduh gambar lalu lampirkan secara manual.</div>
  </div>
  <div class="panel" id="bookPanel">
-  <div class="bookhead"><img src="assets/indofood-logo.jpg" alt="Logo Indofood"><h2>FINISH GOOD ANALYSIS</h2><div class="muted small">DIVISI NOODLE · PENCATATAN QC</div></div>
+  <div class="bookhead"><h2>FINISH GOOD ANALYSIS</h2><div class="muted small">DIVISI NOODLE · PENCATATAN QC</div></div>
   <div class="bookmeta"><span>Hari / Tanggal: <b id="bookDate">—</b></span><span>Nomor: <b id="bookNo">—</b></span></div>
   <div id="bookShifts"></div>
   <div class="small muted" style="text-align:right;margin-top:12px">Dokumen digital · Periksa kembali sebelum digunakan</div>
@@ -92,8 +92,8 @@ footer{text-align:center;color:#8b98a8;font-size:11px;padding:14px}
   <div class="actions" style="margin-top:16px"><button class="btn primary" id="saveSettings">Simpan pengaturan</button><button class="btn outline" id="restoreSettings">Kembalikan default</button></div>
  </div>
  <div class="panel"><h2>Data dan privasi</h2><p class="sub">Data buku disimpan pada penyimpanan browser perangkat ini. Tidak ada server atau akun cloud pada versi ini.</p><div class="actions"><button class="btn danger" id="deleteAll">Hapus semua data tersimpan</button></div></div>
- <div class="panel"><h2>Tentang aplikasi</h2><p class="sub">Finish Good Analysis · alat bantu pencatatan digital. Tampilan menggunakan logo yang diberikan pengguna sebagai referensi. Aplikasi ini bukan sistem resmi perusahaan dan tidak menggantikan prosedur verifikasi QC.</p><div class="small muted">OCR menggunakan Tesseract.js melalui CDN dan memerlukan koneksi internet saat pertama kali memuat mesin OCR.</div>
- <details style="margin-top:14px"><summary style="cursor:pointer;color:#244d7d;font-weight:700">Video pengenalan</summary><video controls playsinline preload="metadata" style="display:block;width:100%;max-height:360px;background:#111;border-radius:12px;margin-top:10px"><source src="assets/intro-video.mp4" type="video/mp4">Browser tidak mendukung pemutaran video.</video></details></div>
+ <div class="panel"><h2>Tentang aplikasi</h2><p class="sub">Finish Good Analysis · alat bantu pencatatan digital. Aplikasi ini bukan sistem resmi perusahaan dan tidak menggantikan prosedur verifikasi QC.</p><div class="small muted">OCR menggunakan Tesseract.js melalui CDN dan memerlukan koneksi internet saat pertama kali memuat mesin OCR.</div>
+ </div>
 </section>
 <footer>Finish Good Analysis · Digital QC Record</footer>
 </div>
@@ -129,54 +129,72 @@ $("runOcr").onclick=async()=>{if(!currentImage)return;if(!window.Tesseract){toas
 function autoHeader(t){let m=t.match(/(\d{1,2})[./-](\d{1,2})[./-](20\d{2})/);if(m){$("workDate").value=`${m[3]}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`}let n=t.match(/(?:Nomor|Nomor\s*:)\s*[:.]?\s*(\d{1,5})/i);if(n)$("scheduleNo").value=n[1]}
 function cleanCode(s){return s.replace(/[|]/g,"I").replace(/\s+/g," ").trim().toUpperCase()}
 function makeDraftFromText(){
- const text=$("ocrText").value;if(!text.trim()){toast("Belum ada teks OCR.");return}
+ const text=$("ocrText").value;
+ if(!text.trim() && !ocrWords.length){toast("Belum ada hasil OCR.");return}
  data={date:$("workDate").value,no:$("scheduleNo").value,shifts:[[],[],[]]};
  let found=0;
- // Prefer positional OCR: the schedule is a 3-shift grid. Keep each shift's flavour
- // in its own horizontal band instead of assigning tokens by OCR reading order.
- if(ocrWords.length){
-  const words=ocrWords.map(w=>({t:(w.text||"").trim().toUpperCase(),x:(w.bbox.x0+w.bbox.x1)/2,y:(w.bbox.y0+w.bbox.y1)/2,h:w.bbox.y1-w.bbox.y0})).filter(w=>w.t);
-  const anchors=[];
-  for(const w of words){
-   const m=w.t.match(/^LINE?\s*(XI|VIII|VII|VI|V|IV|III|II|X|IX|I)$/)||w.t.match(/^(XI|VIII|VII|VI|V|IV|III|II|X|IX|I)$/);
-   if(!m)continue;
-   const roman=m[1];const lineNo=Number(Object.keys(romanName).find(k=>romanName[k]===roman));
-   if(lineNo && !anchors.some(a=>a.line===lineNo&&Math.abs(a.y-w.y)<8))anchors.push({line:lineNo,y:w.y});
-  }
-  anchors.sort((a,b)=>a.y-b.y);
-  const maxY=Math.max(...words.map(w=>w.y));
-  const flavorBands=[[.16,.29],[.44,.57],[.72,.85]];
-  for(let ai=0;ai<anchors.length;ai++){
-   const a=anchors[ai], next=anchors[ai+1];
-   const top=a.y+Math.max(3,(next?a.y<next.y?0:0:0));
-   const bottom=next?next.y-2:maxY+10;
-   for(let si=0;si<3;si++){
-    const [lo,hi]=flavorBands[si];
-    const candidates=words.filter(w=>w.x>=lo*imageWidth()&&w.x<=hi*imageWidth()&&w.y>=top&&w.y<bottom)
-      .filter(w=>/^[A-Z]{2,6}(?:\s*\d{2,3})?$/.test(w.t) && !["SHIFT","FLAVOUR","OUTPUT","LINE"].includes(w.t));
-    // Preserve multiple flavours listed vertically for the same line and shift.
-    const seen=[];
-    for(const w of candidates.sort((x,y)=>x.y-y.y))if(!seen.includes(w.t))seen.push(w.t);
-    for(const code of seen){data.shifts[si].push({...emptyRow(a.line),code:cleanCode(code)});found++;}
+ // Kunci pembacaan: baca tiap baris tabel secara horizontal.
+ // Temukan label Line I-XI di kolom paling kiri, lalu ambil flavour
+ // dari tiga kolom flavour (Shift 1, Shift 2, Shift 3) pada tinggi baris yang sama.
+ if(ocrWords.length && currentImage){
+   const W=currentImage.naturalWidth || $("preview").naturalWidth || 1;
+   const H=currentImage.naturalHeight || $("preview").naturalHeight || 1;
+   const words=ocrWords.map(w=>({
+     t:(w.text||"").trim().toUpperCase().replace(/[.,:;]+$/,""),
+     x:(w.bbox.x0+w.bbox.x1)/2/W,
+     y:(w.bbox.y0+w.bbox.y1)/2/H,
+     x0:w.bbox.x0/W,x1:w.bbox.x1/W,
+     y0:w.bbox.y0/H,y1:w.bbox.y1/H
+   })).filter(w=>w.t && w.x>=0 && w.x<=1 && w.y>=0 && w.y<=1);
+   const romanMap={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10,XI:11};
+   const anchors=[];
+   for(const w of words){
+     if(w.x>.075 && w.x<.205){
+       const m=w.t.match(/^LINE\s*(XI|VIII|VII|VI|V|IV|III|II|IX|X|I)$/) ||
+               w.t.match(/^(XI|VIII|VII|VI|V|IV|III|II|IX|X|I)$/);
+       if(m){
+         const n=romanMap[m[1]];
+         if(!anchors.some(a=>a.line===n && Math.abs(a.y-w.y)<.012)) anchors.push({line:n,y:w.y});
+       }
+     }
    }
-  }
+   anchors.sort((a,b)=>a.y-b.y);
+   // Flavour cells occupy the first sub-column of each shift; broad windows
+   // tolerate skew/perspective while excluding Output/JK/JA columns.
+   const flavorWindows=[[.165,.285],[.445,.555],[.675,.785]];
+   for(let i=0;i<anchors.length;i++){
+     const a=anchors[i];
+     const prev=anchors[i-1], next=anchors[i+1];
+     const top=prev?(prev.y+a.y)/2:a.y-.021;
+     const bottom=next?(a.y+next.y)/2:a.y+.021;
+     for(let si=0;si<3;si++){
+       const [xmin,xmax]=flavorWindows[si];
+       let cell=words.filter(w=>w.x>=xmin && w.x<=xmax && w.y>=top && w.y<bottom)
+         .filter(w=>!/^(SHIFT|FLAVOUR|OUTPUT|LINE|JK|JA)$/i.test(w.t))
+         .filter(w=>/[A-Z]/.test(w.t));
+       if(!cell.length) continue;
+       // Gabungkan token yang berada pada satu sel yang sama, misalnya "RGKR 120".
+       cell.sort((a,b)=>a.y-b.y || a.x-b.x);
+       const clusters=[];
+       for(const w of cell){
+         let c=clusters.find(c=>Math.abs(c.y-w.y)<.012 && w.x0-c.x1<.035 && w.x1>=c.x0);
+         if(!c){clusters.push({parts:[w.t],y:w.y,x0:w.x0,x1:w.x1});}
+         else{c.parts.push(w.t);c.x0=Math.min(c.x0,w.x0);c.x1=Math.max(c.x1,w.x1);}
+       }
+       const codes=clusters.map(c=>c.parts.join(" ").replace(/\s+/g," ").trim())
+         .filter(t=>/^[A-Z]{2,7}(?:\s+\d{2,3})?$/.test(t));
+       for(const code of codes){
+         data.shifts[si].push({...emptyRow(a.line),code});
+         found++;
+       }
+     }
+   }
  }
- // Text-only fallback is intentionally conservative; it does not guess shift columns.
- if(!found){
-  const lines=text.split(/\n/).map(x=>x.trim()).filter(Boolean);
-  const romanPattern="XI|VIII|VII|VI|V|IV|III|II|X|IX|I";
-  for(const line of lines){
-   const lm=line.match(new RegExp("\\bLINE\\s*("+romanPattern+")\\b","i"));if(!lm)continue;
-   const lineNo=Number(Object.keys(romanName).find(k=>romanName[k]===lm[1].toUpperCase()));
-   if(lineNo)data.shifts[0].push(emptyRow(lineNo));
-  }
- }
+ // Tanpa koordinat kata, jangan menebak shift dari urutan teks OCR.
  data.date=$("workDate").value;data.no=$("scheduleNo").value;
  renderEditors();
- toast(found?`Draft posisi dibuat dari ${found} kode flavour. Periksa setiap shift dan line.`:"Belum ada kode flavour yang terbaca dengan yakin. Isi atau koreksi manual dari foto.");
+ toast(found?`Terbaca ${found} kode flavour berdasarkan posisi mendatar per line dan shift. Cocokkan dengan foto.`:"Label line/flavour belum terbaca cukup jelas. Silakan isi manual; OCR tidak akan menebak shift.");
 }
-function imageWidth(){return currentImage?Math.max(1,document.getElementById("preview").naturalWidth||1000):1000}
-
 $("makeDraft").onclick=makeDraftFromText;
 function renderEditors(){
  const root=$("editorShifts");root.innerHTML="";
