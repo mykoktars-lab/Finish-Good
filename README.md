@@ -1,4 +1,4 @@
-# Finish Good Analysis — PWA Edition
+# Finish Good Analysis — PWA Edition v2.0 beta
 
 Aplikasi web progresif (PWA) untuk pencatatan Finish Good Analysis tiga shift.
 
@@ -21,5 +21,6 @@ Aplikasi web progresif (PWA) untuk pencatatan Finish Good Analysis tiga shift.
 - Service worker menyimpan shell aplikasi dan beberapa aset lokal untuk pembukaan ulang saat offline.
 - OCR Tesseract.js dan ekspor gambar html2canvas dimuat dari CDN sehingga fitur tersebut memerlukan internet, terutama pada pemakaian pertama.
 - Penyimpanan buku masih lokal di browser/perangkat, belum tersinkron antar pengguna.
-- OCR adalah alat bantu; hasil kode flavour, nomor line, dan angka wajib diperiksa manusia sebelum dipakai.
+- OCR v2 mencoba membaca posisi kolom flavour per shift dari koordinat kata pada foto tabel. Pembacaan masih beta: kode yang mirip, foto miring, crop, atau tabel dengan tata letak berbeda dapat keliru. Selalu cocokkan hasil dengan foto asli.
+- Kolom Output, JK, dan JA dari jadwal belum diisikan otomatis ke kolom tambahan; kolom tambahan tetap dapat diedit manual.
 - Contoh foto jadwal dan logo hanya disertakan sebagai aset yang diberikan untuk prototipe. Pastikan ada izin perusahaan sebelum repository atau situs dipublikasikan.
