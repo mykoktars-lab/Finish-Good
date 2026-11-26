@@ -2,8 +2,8 @@
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102f59"><title>Finish Good Analysis</title>
-<link rel="icon" type="image/svg+xml" href="assets/app-icon.svg">
+<meta name="theme-color" content="#102f59"><meta name="description" content="Digital Finish Good QC production record"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FG Analysis"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Finish Good Analysis</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="assets/app-icon-192.png"><link rel="apple-touch-icon" href="assets/app-icon-180.png">
 <style>
 :root{--navy:#102f59;--blue:#244d7d;--ink:#17263a;--muted:#718096;--line:#e5eaf0;--bg:#f4f6f9;--white:#fff;--green:#16865b;--red:#c44747;--shadow:0 8px 28px rgba(16,47,89,.07)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -35,7 +35,7 @@ footer{text-align:center;color:#8b98a8;font-size:11px;padding:14px}
 <div class="app">
 <header>
  <div class="brand"><img class="logo" src="assets/indofood-logo.jpg" alt="Logo Indofood"><div><h1>Finish Good Analysis</h1><p>Digital production record · QC</p></div></div>
- <div class="header-actions"><span class="pill">FG ANALYSIS</span><button class="btn outline" id="settingsQuick">⚙ Pengaturan</button></div>
+ <div class="header-actions"><span class="pill">FG ANALYSIS</span><button class="btn secondary" id="installApp" hidden>＋ Pasang aplikasi</button><button class="btn outline" id="settingsQuick">⚙ Pengaturan</button></div>
 </header>
 <nav class="no-print">
  <button class="navbtn active" data-page="inputPage">① Input Jadwal</button>
@@ -198,4 +198,31 @@ $("shareWA").onclick=async()=>{try{const blob=await makePng();if(!blob)return;co
 function init(){const saved=JSON.parse(localStorage.getItem("fg_current")||"null");if(saved){data=saved;$("workDate").value=data.date||"";$("scheduleNo").value=data.no||""}else data.shifts=[[],[],[]];renderEditors()}
 init();
 </script>
+
+<script>
+let deferredInstallPrompt = null;
+const installButton = document.getElementById("installApp");
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  if (installButton) installButton.hidden = false;
+});
+if (installButton) installButton.addEventListener("click", async () => {
+  if (!deferredInstallPrompt) {
+    alert("Jika tombol pemasangan belum tersedia, buka menu Chrome (⋮), lalu pilih Tambahkan ke layar utama atau Install app.");
+    return;
+  }
+  deferredInstallPrompt.prompt();
+  await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt = null;
+  installButton.hidden = true;
+});
+window.addEventListener("appinstalled", () => {
+  if (installButton) installButton.hidden = true;
+});
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(err => console.warn("Service worker:", err)));
+}
+</script>
+
 </body></html>
